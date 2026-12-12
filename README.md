@@ -7,4 +7,4 @@ boink engine is a remaster of my old engine Vani Psych and its a fork of psych e
 more things will be planned for the future.
 
 > [!NOTE]
-> this repository is simply just for builds you can download. source code stuff is in google drive.
+> this repository is simply just for builds you can download. source code stuff is in google drive. links are found in [SourceCodeLinks.md](https://github.com/EpikGuyVani/FNF-BoinkEngineBuilds/blob/main/SourceCodeLinks.md)
